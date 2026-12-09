@@ -1,0 +1,51 @@
+{
+  "warehouses": [
+    { "id": "w1", "name": "Jaipur Central", "capacity": 1000 },
+    { "id": "w2", "name": "Delhi North", "capacity": 800 },
+    { "id": "w3", "name": "Mumbai West", "capacity": 600 }
+  ],
+  "suppliers": [
+    { "id": "s1", "name": "Bharat Electronics Supply", "contact": "+91 98000 00001" },
+    { "id": "s2", "name": "Fresh Foods Co.", "contact": "+91 98000 00002" },
+    { "id": "s3", "name": "Office Hub Ltd.", "contact": "+91 98000 00003" }
+  ],
+  "products": [
+    { "id": "p1", "sku": "SKU-EL-001", "name": "USB-C Cable 1m", "category": "Electronics", "supplierId": "s1", "unitCost": 120, "reorderLevel": 40, "stock": { "w1": 55, "w2": 20, "w3": 10 } },
+    { "id": "p2", "sku": "SKU-EL-002", "name": "Wireless Mouse", "category": "Electronics", "supplierId": "s1", "unitCost": 450, "reorderLevel": 25, "stock": { "w1": 12, "w2": 5, "w3": 0 } },
+    { "id": "p3", "sku": "SKU-EL-003", "name": "Power Bank 10000mAh", "category": "Electronics", "supplierId": "s1", "unitCost": 900, "reorderLevel": 15, "stock": { "w1": 30, "w2": 10, "w3": 8 } },
+    { "id": "p4", "sku": "SKU-EL-004", "name": "Bluetooth Speaker", "category": "Electronics", "supplierId": "s1", "unitCost": 1500, "reorderLevel": 10, "stock": { "w1": 6, "w2": 3, "w3": 2 } },
+    { "id": "p5", "sku": "SKU-FD-001", "name": "Basmati Rice 5kg", "category": "Food", "supplierId": "s2", "unitCost": 480, "reorderLevel": 50, "stock": { "w1": 120, "w2": 60, "w3": 40 } },
+    { "id": "p6", "sku": "SKU-FD-002", "name": "Cooking Oil 1L", "category": "Food", "supplierId": "s2", "unitCost": 160, "reorderLevel": 80, "stock": { "w1": 30, "w2": 25, "w3": 15 } },
+    { "id": "p7", "sku": "SKU-FD-003", "name": "Instant Oats 500g", "category": "Food", "supplierId": "s2", "unitCost": 210, "reorderLevel": 30, "stock": { "w1": 10, "w2": 8, "w3": 4 } },
+    { "id": "p8", "sku": "SKU-OF-001", "name": "A4 Paper Ream", "category": "Office", "supplierId": "s3", "unitCost": 310, "reorderLevel": 20, "stock": { "w1": 40, "w2": 15, "w3": 20 } },
+    { "id": "p9", "sku": "SKU-OF-002", "name": "Gel Pen Pack (10)", "category": "Office", "supplierId": "s3", "unitCost": 90, "reorderLevel": 30, "stock": { "w1": 60, "w2": 22, "w3": 18 } },
+    { "id": "p10", "sku": "SKU-OF-003", "name": "Heavy Duty Stapler", "category": "Office", "supplierId": "s3", "unitCost": 260, "reorderLevel": 5, "stock": { "w1": 4, "w2": 0, "w3": 6 } }
+  ],
+  "movements": [
+    { "id": "m1", "date": "2026-11-02", "type": "in", "productId": "p1", "warehouseId": "w1", "qty": 60, "note": "Opening stock" },
+    { "id": "m2", "date": "2026-11-02", "type": "in", "productId": "p2", "warehouseId": "w1", "qty": 30, "note": "Opening stock" },
+    { "id": "m3", "date": "2026-11-03", "type": "in", "productId": "p5", "warehouseId": "w1", "qty": 150, "note": "PO-1002 received" },
+    { "id": "m4", "date": "2026-11-04", "type": "in", "productId": "p6", "warehouseId": "w1", "qty": 50, "note": "PO-1002 received" },
+    { "id": "m5", "date": "2026-11-05", "type": "in", "productId": "p8", "warehouseId": "w1", "qty": 50, "note": "Opening stock" },
+    { "id": "m6", "date": "2026-11-06", "type": "in", "productId": "p9", "warehouseId": "w1", "qty": 80, "note": "Opening stock" },
+    { "id": "m7", "date": "2026-11-07", "type": "out", "productId": "p1", "warehouseId": "w1", "qty": 15, "note": "Order #221" },
+    { "id": "m8", "date": "2026-11-08", "type": "out", "productId": "p2", "warehouseId": "w1", "qty": 10, "note": "Order #224" },
+    { "id": "m9", "date": "2026-11-09", "type": "out", "productId": "p5", "warehouseId": "w1", "qty": 40, "note": "Order #227" },
+    { "id": "m10", "date": "2026-11-10", "type": "out", "productId": "p6", "warehouseId": "w1", "qty": 20, "note": "Order #230" },
+    { "id": "m11", "date": "2026-11-11", "type": "transfer", "productId": "p5", "warehouseId": "w1", "toWarehouseId": "w2", "qty": 50, "note": "Rebalance north" },
+    { "id": "m12", "date": "2026-11-12", "type": "out", "productId": "p7", "warehouseId": "w1", "qty": 14, "note": "Order #233" },
+    { "id": "m13", "date": "2026-11-13", "type": "out", "productId": "p2", "warehouseId": "w1", "qty": 8, "note": "Order #236" },
+    { "id": "m14", "date": "2026-11-14", "type": "in", "productId": "p3", "warehouseId": "w2", "qty": 10, "note": "Supplier delivery" },
+    { "id": "m15", "date": "2026-11-15", "type": "out", "productId": "p9", "warehouseId": "w1", "qty": 12, "note": "Order #239" },
+    { "id": "m16", "date": "2026-11-17", "type": "out", "productId": "p1", "warehouseId": "w2", "qty": 6, "note": "Order #242" },
+    { "id": "m17", "date": "2026-11-18", "type": "transfer", "productId": "p2", "warehouseId": "w1", "toWarehouseId": "w3", "qty": 6, "note": "Mumbai stock top-up" },
+    { "id": "m18", "date": "2026-11-20", "type": "out", "productId": "p5", "warehouseId": "w2", "qty": 25, "note": "Order #247" },
+    { "id": "m19", "date": "2026-11-22", "type": "out", "productId": "p10", "warehouseId": "w3", "qty": 6, "note": "Order #250" },
+    { "id": "m20", "date": "2026-11-25", "type": "in", "productId": "p7", "warehouseId": "w1", "qty": 20, "note": "Supplier delivery" }
+  ],
+  "purchaseOrders": [
+    { "id": "po1", "number": "PO-1001", "supplierId": "s1", "status": "Pending", "createdAt": "2026-11-26", "lines": [{ "productId": "p2", "qty": 50 }, { "productId": "p1", "qty": 100 }] },
+    { "id": "po2", "number": "PO-1002", "supplierId": "s2", "status": "Received", "createdAt": "2026-11-01", "receivedAt": "2026-11-03", "lines": [{ "productId": "p5", "qty": 150 }, { "productId": "p6", "qty": 50 }] },
+    { "id": "po3", "number": "PO-1003", "supplierId": "s3", "status": "Pending", "createdAt": "2026-11-27", "lines": [{ "productId": "p8", "qty": 40 }] }
+  ]
+}
