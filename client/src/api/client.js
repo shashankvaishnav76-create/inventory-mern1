@@ -1,6 +1,6 @@
 // Calls the Express API. In development, Vite proxies /api to localhost:5000.
 // In production, set VITE_API_URL to your server URL (for example https://inventory-api.onrender.com).
-const BASE = `${import.meta.env.VITE_API_URL || ''}/api`;
+const BASE = '/api';
 
 async function request(path, { method = 'GET', body } = {}) {
   const res = await fetch(`${BASE}${path}`, {
